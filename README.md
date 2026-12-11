@@ -1,6 +1,6 @@
 # leone perdigão
 
-ai architect & engineer · 15+ yrs in software · independent principal architect
+ai architect & engineer · 15+ yrs in software
 
 `ml systems` `genai` `agentic architectures` `llm/mlops` `ai security` `computer vision` `reinforcement learning`
 
